@@ -11,7 +11,7 @@ BC Breaks in coming v0.2:
 - All constructors called as `new static()` are now final
 - Removed `doForEach()` from `Arr` and `ImmutableArray`; use `Call::with()` and `Call::withArgs()` instead
 - Removed `Language\Inflector`; Method `underscore()` moved to `Str`
-- Removed experimental `Database\SimplePdo` and all database things; will be moved to separate repo under SqlFtw namespace
+- Removed experimental `Database\SimplePdo` and all database things; will be moved to separate repo under https://github.com/SQLFTW
 - Removed `Collection`
 - Removed `Email\*`
 - Removed `NonIterable` interface; use PHPStan checks instead
