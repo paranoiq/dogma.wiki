@@ -6,7 +6,7 @@ BC Breaks in coming v0.2:
 - `TimeInterval` and `DayOfYearInterval` no longer implement `Interval` interface; introduced `ModuloInterval` interface instead
 - `TimeInterval` and `DateTimeInterval` no longer implement `OpenClosedInterval`
 - `Enums` and `Sets` are no longer singleton values (no longer comparable with `===`); always use `->equals()`
-- *todo* `Type` is no longer singleton value
+- **todo:** `Type` is no longer singleton value
 - `HttpResponseStatus` now does not include Curl error codes; added `HttpOrCurlStatus` instead
 - `System\Environment` replaced by `System\Os`
 - `PowersOfTwo` renamed to `Math\PowersOfTwo`
