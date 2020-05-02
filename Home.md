@@ -9,8 +9,9 @@ BC Breaks in coming v0.2:
 - `HttpResponseStatus` now does not include Curl error codes; Added `HttpOrCurlStatus` instead
 - `System\Environment` replaced by `System\Os`
 - All constructors called as `new static()` are now final
+- Removed `doForEach()` from `Arr` and `ImmutableArray`; use `Call::with()` and `Call::withArgs()` instead
 - Removed `Language\Inflector`; Method `underscore()` moved to `Str`
-- Removed experimental `Database\SimplePdo` and all database things
+- Removed experimental `Database\SimplePdo` and all database things; will be moved to separate repo under SqlFtw namespace
 - Removed `Collection`
 - Removed `Email\*`
-- Removed `NonIterable` interface
+- Removed `NonIterable` interface; use PHPStan checks instead
