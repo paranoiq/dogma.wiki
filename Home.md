@@ -8,6 +8,7 @@ BC Breaks in coming v0.2:
 - `Enums` and `Sets` are no longer singleton values (no longer comparable with `===`); always use `->equals()`
 - `HttpResponseStatus` now does not include Curl error codes; added `HttpOrCurlStatus` instead
 - `System\Environment` replaced by `System\Os`
+- `PowersOfTwo` renamed to `Math\PowersOfTwo`
 - All constructors called as `new static()` are now final
 - Removed `doForEach()` from `Arr` and `ImmutableArray`; use `Call::with()` and `Call::withArgs()` instead
 - Removed `Language\Inflector`; Method `underscore()` moved to `Str`
