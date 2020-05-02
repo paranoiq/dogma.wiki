@@ -6,7 +6,7 @@ BC Breaks in coming v0.2:
 - `TimeInterval` and `DayOfYearInterval` no longer implement `Interval` interface; introduced `ModuloInterval` interface instead
 - `TimeInterval` and `DateTimeInterval` no longer implement `OpenClosedInterval`
 - `Enums` and `Sets` are no longer singleton values (no longer comparable with `===`)
-- `HttpResponseStatus` now does not include Curl error codes; Added `HttpOrCurlStatus` instead
+- `HttpResponseStatus` now does not include Curl error codes; added `HttpOrCurlStatus` instead
 - `System\Environment` replaced by `System\Os`
 - All constructors called as `new static()` are now final
 - Removed `doForEach()` from `Arr` and `ImmutableArray`; use `Call::with()` and `Call::withArgs()` instead
@@ -15,3 +15,4 @@ BC Breaks in coming v0.2:
 - Removed `Collection`
 - Removed `Email\*`
 - Removed `NonIterable` interface; use PHPStan checks instead
+- (???) Removed experimental `Application/*`; will be moved to separate repo
