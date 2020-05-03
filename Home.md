@@ -15,7 +15,7 @@ BC Breaks in coming v0.2:
 - Removed `Language\Inflector`; Method `underscore()` moved to `Str`
 - Removed experimental `Database\SimplePdo` and all database things; will be moved to separate repo under https://github.com/SQLFTW
 - Removed `Collection`
-- (???) Removed `RegExp`
+- Removed `RegExp`
 - Removed `Email\*`
 - Removed `NonIterable` interface; use PHPStan checks instead
 - (???) Removed experimental `Application/*`; will be moved to separate repo
