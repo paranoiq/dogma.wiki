@@ -1,26 +1,15 @@
 Dogma
 =====
 
-BC Breaks already in v0.1.x:
-- Minimal version of PHP moved from 7.1 to 7.2
-- Sequence refactored to interface; methods moved to IntCalc or individual sequence implementations
+Planned:
+- Make all interval sets always normalized and make all operations on them optimal - O(m+n) or sth like that
+- Make all types equalable and coparable with their descendants. Now only same classes can be compared (except Enums and Sets)
+- Finish Date/Time formatting with cool conditional formatting groups 🤩
+- Make streamable interval sets based on iterators or generators (.NET has streamable types for years)
+- Inherit only from abstract exceptions
+- Other things and stuffs
 
-BC Breaks in coming v0.2:
-- `TimeInterval` and `DayOfYearInterval` no longer implement `Interval` interface; introduced `ModuloInterval` interface instead
-- `TimeInterval` and `DateTimeInterval` no longer implement `OpenClosedInterval`
-- `Enums` and `Sets` are no longer singleton values (no longer comparable with `===`); always use `->equals()`
-- `HttpResponseStatus` now does not include Curl error codes; added `HttpOrCurlStatus` instead
-- `System\Environment` replaced by `System\Os`
-- `PowersOfTwo` renamed to `Math\PowersOfTwo`
-- All constructors called as `new static()` are now final
-- Removed `doForEach()` from `Arr` and `ImmutableArray`; use `Call::with()` and `Call::withArgs()` instead
-- Removed `Language\Inflector`; Method `underscore()` moved to `Str`
-- Removed experimental `Database\SimplePdo` and all database things; will be moved to separate repo under https://github.com/SQLFTW
-- Removed `Collection`
-- Removed `RegExp`
-- Removed `Email\*`
-- Removed `NonIterable` interface; use PHPStan checks instead
-- (???) Removed experimental `Application/*`; will be moved to separate repo
-- **todo:** Time interval formatters moved from Time\Interval to Time\Format
-
-- **todo:** `Type` and `Mapper` removed - needs refactoring due to non-FQN names, PHPStan compatible annotations and https://wiki.php.net/rfc/named_params
+BC Breaks planned for v0.3:
+- (???) Remove experimental `Application/*`; will be moved to separate repo
+- Move time interval formatters from Time\Interval to Time\Format
+- Remove `Type` and `Mapper` - needs refactoring due to non-FQN names, PHPStan compatible annotations and https://wiki.php.net/rfc/named_params
