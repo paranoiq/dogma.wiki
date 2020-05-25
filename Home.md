@@ -10,7 +10,8 @@ Planned:
 - Other things and stuffs
 
 BC Breaks planned for v0.3:
-- (???) Remove experimental `Application/*`; will be moved to separate repo
 - Move time interval formatters from Time\Interval to Time\Format
 - Remove `Type` and `Mapper` - needs refactoring due to non-FQN names, PHPStan compatible annotations and https://wiki.php.net/rfc/named_params
+- Remove experimental `Application/*`; will be moved to separate repo
+- Remove experimental SimplePdo; will be moved to separate repo
 - Remove trivial methods on Arr
