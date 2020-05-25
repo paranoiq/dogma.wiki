@@ -7,10 +7,10 @@ Planned:
 - Finish Date/Time formatting with cool conditional formatting groups 🤩
 - Make streamable interval sets based on iterators or generators (.NET has streamable types for years)
 - Inherit only from abstract exceptions
-- Deprecate trivial methods on Arr
 - Other things and stuffs
 
 BC Breaks planned for v0.3:
 - (???) Remove experimental `Application/*`; will be moved to separate repo
 - Move time interval formatters from Time\Interval to Time\Format
 - Remove `Type` and `Mapper` - needs refactoring due to non-FQN names, PHPStan compatible annotations and https://wiki.php.net/rfc/named_params
+- Remove trivial methods on Arr
