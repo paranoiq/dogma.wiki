@@ -7,6 +7,7 @@ Planned:
 - Finish Date/Time formatting with cool conditional formatting groups 🤩
 - Make streamable interval sets based on iterators or generators (.NET has streamable types for years)
 - Inherit only from abstract exceptions
+- Deprecate trivial methods on Arr
 - Other things and stuffs
 
 BC Breaks planned for v0.3:
